@@ -1,6 +1,7 @@
+#N=6000
 import json,os,base64
 from urllib.request import*
-N=6000;M=10**5;S=[-1]*128;J=[-1]*128
+N=6000;M=100000;S=[-1]*128;J=[-1]*128
 for q in range(32):
  r=q>>2;f=(q&3)*2+(r&1)
  for d in range(4):
